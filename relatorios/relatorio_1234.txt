@@ -1,0 +1,17 @@
+Relatório
+
+        Informações da Aeronave:
+        - Código: 1234
+        - Modelo: jato
+        - Tipo: COMERCIAL
+        - Capacidade: 120 passageiros
+        - Alcance: 300 km
+
+        Peças utilizadas:
+        - asa
+
+        Etapas realizadas:
+        - fuselagem (Prazo: 12/23)
+
+        Resultados dos Testes:
+        - ELETRICO (Resultado: APROVADO)

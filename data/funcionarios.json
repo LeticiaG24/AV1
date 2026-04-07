@@ -1,0 +1,20 @@
+[
+  {
+    "id": "13",
+    "nome": "Lula",
+    "telefone": "12989873",
+    "endereco": "av.bobo",
+    "usuario": "u",
+    "senha": "103392",
+    "nivelPermissao": "ADMINISTRADOR"
+  },
+  {
+    "id": "1",
+    "nome": "juju",
+    "telefone": "19389328",
+    "endereco": "av.sp",
+    "usuario": "juju1",
+    "senha": "1234",
+    "nivelPermissao": "OPERADOR"
+  }
+]

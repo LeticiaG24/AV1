@@ -1,0 +1,41 @@
+[
+  {
+    "pecas": [
+      {
+        "nome": "asa",
+        "tipo": "NACIONAL",
+        "fornecedor": "BH",
+        "status": "PRONTA"
+      }
+    ],
+    "etapas": [
+      {
+        "nome": "fuselagem",
+        "prazo": "12/23",
+        "status": "PENDENTE",
+        "funcionarios": [
+          {
+            "id": "1",
+            "nome": "juju",
+            "telefone": "19389328",
+            "endereco": "av.sp",
+            "usuario": "juju1",
+            "senha": "1234",
+            "nivelPermissao": "OPERADOR"
+          }
+        ]
+      }
+    ],
+    "testes": [
+      {
+        "tipo": "ELETRICO",
+        "resultado": "APROVADO"
+      }
+    ],
+    "codigo": "1234",
+    "modelo": "jato",
+    "tipo": "COMERCIAL",
+    "capacidade": 120,
+    "alcance": 300
+  }
+]
